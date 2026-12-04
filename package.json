@@ -1,0 +1,20 @@
+{
+  "name": "packable",
+  "version": "0.1.0",
+  "description": "",
+  "type": "module",
+  "module": "src/index.ts",
+  "author": "cet <cets021@gmail.com>",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "dev": "bun --watch src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "discord.js": "^14.28.1"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "typescript": "^7.0.2"
+  }
+}
